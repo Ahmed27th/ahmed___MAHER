@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Sushi - Premium Asian Restaurant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h1>O Sushi</h1>
+                    <p class="tagline">Asian Cuisine</p>
+                </div>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#specialties" class="nav-link">Specialties</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li><a href="#reservation" class="btn-reserve">Reserve Table</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-fade-in">Welcome to O Sushi</h1>
+            <p class="hero-subtitle animate-fade-in">Experience Authentic Asian Flavors</p>
+            <p class="hero-description animate-fade-in">Where tradition meets innovation in every dish</p>
+            <div class="hero-buttons animate-fade-in">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#reservation" class="btn btn-secondary">Book a Table</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-label">Our Story</span>
+                    <h2 class="section-title">Authentic Asian Cuisine</h2>
+                    <p>At O Sushi, we bring you the finest Asian culinary experience with a perfect blend of traditional recipes and modern techniques. Our master chefs craft each dish with passion and precision.</p>
+                    <p>Since our establishment, we've been committed to using only the freshest ingredients sourced locally and internationally to ensure every meal is an unforgettable experience.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <h3>🍱</h3>
+                            <h4>Fresh Ingredients</h4>
+                            <p>Daily sourced premium quality ingredients</p>
+                        </div>
+                        <div class="feature">
+                            <h3>👨‍🍳</h3>
+                            <h4>Expert Chefs</h4>
+                            <p>Trained in traditional Asian cuisine</p>
+                        </div>
+                        <div class="feature">
+                            <h3>🎋</h3>
+                            <h4>Authentic Taste</h4>
+                            <p>Traditional recipes passed down generations</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
+                            <rect fill="#1a1a1a" width="400" height="500"/>
+                            <circle cx="200" cy="250" r="80" fill="#c9a961" opacity="0.2"/>
+                            <text x="200" y="260" font-size="60" fill="#c9a961" text-anchor="middle" font-family="serif">O</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Menu</span>
+                <h2 class="section-title">Signature Dishes</h2>
+                <p class="section-description">Explore our carefully curated selection of authentic Asian cuisine</p>
+            </div>
+
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="sushi">Sushi</button>
+                <button class="filter-btn" data-filter="rolls">Rolls</button>
+                <button class="filter-btn" data-filter="noodles">Noodles</button>
+                <button class="filter-btn" data-filter="appetizers">Appetizers</button>
+            </div>
+
+            <div class="menu-grid">
+                <div class="menu-item" data-category="sushi">
+                    <div class="menu-item-image">
+                        <div class="placeholder-img sushi-img"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Nigiri Sushi Set</h3>
+                        <p>8 pieces of premium nigiri with fresh salmon, tuna, and yellowtail</p>
+                        <span class="price">$24.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="rolls">
+                    <div class="menu-item-image">
+                        <div class="placeholder-img roll-img"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Dragon Roll</h3>
+                        <p>Shrimp tempura, avocado, topped with eel and special sauce</p>
+                        <span class="price">$16.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="rolls">
+                    <div class="menu-item-image">
+                        <div class="placeholder-img roll-img"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Rainbow Roll</h3>
+                        <p>California roll topped with assorted fresh fish</p>
+                        <span class="price">$15.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="noodles">
+                    <div class="menu-item-image">
+                        <div class="placeholder-img noodle-img"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Ramen Bowl</h3>
+                        <p>Rich tonkotsu broth with chashu pork, egg, and vegetables</p>
+                        <span class="price">$14.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="noodles">
+                    <div class="menu-item-image">
+                        <div class="placeholder-img noodle-img"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Pad Thai</h3>
+                        <p>Stir-fried rice noodles with shrimp, tofu, peanuts, and lime</p>
+                        <span class="price">$13.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="appetizers">
+                    <div class="menu-item-image">
+                        <div class="placeholder-img appetizer-img"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Gyoza</h3>
+                        <p>Pan-fried dumplings filled with pork and vegetables</p>
+                        <span class="price">$7.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="appetizers">
+                    <div class="menu-item-image">
+                        <div class="placeholder-img appetizer-img"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Edamame</h3>
+                        <p>Steamed soybeans with sea salt</p>
+                        <span class="price">$5.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="sushi">
+                    <div class="menu-item-image">
+                        <div class="placeholder-img sushi-img"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Sashimi Platter</h3>
+                        <p>12 pieces of fresh assorted sashimi</p>
+                        <span class="price">$28.99</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialties Section -->
+    <section class="specialties" id="specialties">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Chef's Selection</span>
+                <h2 class="section-title">Today's Specialties</h2>
+            </div>
+            <div class="specialties-grid">
+                <div class="specialty-card">
+                    <div class="specialty-badge">Chef's Pick</div>
+                    <div class="specialty-image">
+                        <div class="placeholder-img special-img"></div>
+                    </div>
+                    <h3>Omakase Experience</h3>
+                    <p>Let our chef guide you through a 10-course culinary journey</p>
+                    <span class="price">$89.99</span>
+                    <button class="btn btn-small">Order Now</button>
+                </div>
+
+                <div class="specialty-card">
+                    <div class="specialty-badge">Popular</div>
+                    <div class="specialty-image">
+                        <div class="placeholder-img special-img"></div>
+                    </div>
+                    <h3>Volcano Roll</h3>
+                    <p>Spicy tuna, jalapeño, topped with our signature spicy mayo</p>
+                    <span class="price">$17.99</span>
+                    <button class="btn btn-small">Order Now</button>
+                </div>
+
+                <div class="specialty-card">
+                    <div class="specialty-badge">New</div>
+                    <div class="specialty-image">
+                        <div class="placeholder-img special-img"></div>
+                    </div>
+                    <h3>Wagyu Beef Tataki</h3>
+                    <p>Seared wagyu beef with ponzu sauce and microgreens</p>
+                    <span class="price">$34.99</span>
+                    <button class="btn btn-small">Order Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Gallery</span>
+                <h2 class="section-title">Visual Journey</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="placeholder-img gallery-placeholder"></div>
+                </div>
+                <div class="gallery-item">
+                    <div class="placeholder-img gallery-placeholder"></div>
+                </div>
+                <div class="gallery-item">
+                    <div class="placeholder-img gallery-placeholder"></div>
+                </div>
+                <div class="gallery-item">
+                    <div class="placeholder-img gallery-placeholder"></div>
+                </div>
+                <div class="gallery-item">
+                    <div class="placeholder-img gallery-placeholder"></div>
+                </div>
+                <div class="gallery-item">
+                    <div class="placeholder-img gallery-placeholder"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="reservation" id="reservation">
+        <div class="container">
+            <div class="reservation-content">
+                <div class="reservation-info">
+                    <span class="section-label">Reservation</span>
+                    <h2 class="section-title">Book Your Table</h2>
+                    <p>Experience the finest Asian cuisine in an elegant atmosphere. Reserve your table now and let us serve you an unforgettable meal.</p>
+                    <div class="info-items">
+                        <div class="info-item">
+                            <span class="icon">📍</span>
+                            <div>
+                                <h4>Location</h4>
+                                <p>123 Sushi Street, Downtown<br>City, State 12345</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="icon">🕐</span>
+                            <div>
+                                <h4>Opening Hours</h4>
+                                <p>Mon-Thu: 11:30 AM - 10:00 PM<br>Fri-Sun: 11:30 AM - 11:00 PM</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="icon">📞</span>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>(555) 123-4567</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="reservation-form">
+                    <form id="reservationForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Date</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Time</label>
+                                <input type="time" id="time" name="time" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Number of Guests</label>
+                            <select id="guests" name="guests" required>
+                                <option value="">Select...</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6+">6+ Guests</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Special Requests</label>
+                            <textarea id="message" name="message" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Reserve Table</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Get In Touch</span>
+                <h2 class="section-title">Contact Us</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-map">
+                    <div class="map-placeholder">
+                        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                            <rect fill="#2a2a2a" width="400" height="300"/>
+                            <path d="M200 100 L220 140 L180 140 Z" fill="#c9a961"/>
+                            <text x="200" y="180" font-size="16" fill="#c9a961" text-anchor="middle">123 Sushi Street</text>
+                            <text x="200" y="200" font-size="14" fill="#999" text-anchor="middle">Downtown, City, State</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>O Sushi</h3>
+                    <p>Experience authentic Asian cuisine crafted with passion and served with excellence.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#reservation">Reservations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li>📍 123 Sushi Street</li>
+                        <li>📞 (555) 123-4567</li>
+                        <li>✉ info@osushi.com</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Opening Hours</h4>
+                    <ul>
+                        <li>Monday - Thursday</li>
+                        <li>11:30 AM - 10:00 PM</li>
+                        <li>Friday - Sunday</li>
+                        <li>11:30 AM - 11:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 O Sushi Restaurant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
