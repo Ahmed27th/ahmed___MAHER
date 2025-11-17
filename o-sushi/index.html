@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Sushi - Authentic Japanese Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>O <span>Sushi</span></h1>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to O Sushi</h1>
+            <p class="hero-subtitle">Experience Authentic Japanese Cuisine</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#contact" class="btn btn-secondary">Reserve Table</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Story</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Traditional Japanese Excellence</h3>
+                    <p>At O Sushi, we bring the authentic taste of Japan to your table. Our master chefs have trained for years in the art of sushi making, ensuring every dish is a masterpiece.</p>
+                    <p>We use only the freshest ingredients, sourced daily from local markets and imported directly from Japan. Our commitment to quality and tradition sets us apart.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-fish"></i>
+                            <h4>Fresh Ingredients</h4>
+                            <p>Daily sourced seafood</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-award"></i>
+                            <h4>Master Chefs</h4>
+                            <p>Trained in Japan</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-heart"></i>
+                            <h4>Made with Love</h4>
+                            <p>Traditional recipes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Menu</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Discover our exquisite selection of Japanese delicacies</p>
+            </div>
+            
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="sushi">Sushi</button>
+                <button class="category-btn" data-category="sashimi">Sashimi</button>
+                <button class="category-btn" data-category="rolls">Rolls</button>
+                <button class="category-btn" data-category="special">Special</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Sushi Items -->
+                <div class="menu-item" data-category="sushi">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-fish"></i>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Nigiri Sushi Set</h3>
+                        <p>8 pieces of chef's selection nigiri</p>
+                        <span class="price">$24.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="sushi">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-fish"></i>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Salmon Nigiri</h3>
+                        <p>Fresh Norwegian salmon on seasoned rice</p>
+                        <span class="price">$6.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="sushi">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-fish"></i>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Tuna Nigiri</h3>
+                        <p>Premium bluefin tuna</p>
+                        <span class="price">$7.99</span>
+                    </div>
+                </div>
+
+                <!-- Sashimi Items -->
+                <div class="menu-item" data-category="sashimi">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-fish"></i>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Sashimi Deluxe</h3>
+                        <p>15 pieces of assorted fresh sashimi</p>
+                        <span class="price">$32.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="sashimi">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-fish"></i>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Salmon Sashimi</h3>
+                        <p>6 pieces of fresh salmon</p>
+                        <span class="price">$14.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="sashimi">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-fish"></i>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Tuna Sashimi</h3>
+                        <p>6 pieces of premium tuna</p>
+                        <span class="price">$16.99</span>
+                    </div>
+                </div>
+
+                <!-- Rolls -->
+                <div class="menu-item" data-category="rolls">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-fish"></i>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>California Roll</h3>
+                        <p>Crab, avocado, cucumber</p>
+                        <span class="price">$8.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="rolls">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-fish"></i>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Spicy Tuna Roll</h3>
+                        <p>Tuna, spicy mayo, cucumber</p>
+                        <span class="price">$9.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="rolls">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-fish"></i>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Dragon Roll</h3>
+                        <p>Eel, cucumber, avocado on top</p>
+                        <span class="price">$13.99</span>
+                    </div>
+                </div>
+
+                <!-- Special Items -->
+                <div class="menu-item" data-category="special">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>O Sushi Special</h3>
+                        <p>Chef's signature creation</p>
+                        <span class="price">$28.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="special">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Rainbow Roll</h3>
+                        <p>Assorted fish on California roll</p>
+                        <span class="price">$15.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="special">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Omakase Experience</h3>
+                        <p>Chef's choice tasting menu</p>
+                        <span class="price">$65.99</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Gallery</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">A glimpse into our culinary artistry</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-image"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-image"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-image"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-image"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-image"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-image"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contact Us</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Reserve your table or get in touch</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>123 Sushi Street, Tokyo District<br>New York, NY 10001</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@osushi.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Mon-Fri: 11:00 AM - 10:00 PM<br>Sat-Sun: 12:00 PM - 11:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="reservationForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="date" id="date" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="time" id="time" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="guests" required>
+                                <option value="">Number of Guests</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5+ Guests</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" placeholder="Special Requests"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Reserve Table</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>O <span>Sushi</span></h3>
+                    <p>Experience the finest Japanese cuisine in an elegant atmosphere.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@osushi.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Sushi Street, NY</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for special offers</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 O Sushi. All rights reserved. | Designed with <i class="fas fa-heart"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
